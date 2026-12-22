@@ -1,0 +1,194 @@
+{
+  "time": "2026-12-21T07:25:02.798Z",
+  "log": [
+    [
+      "미인증",
+      "GET /api/private",
+      401,
+      {
+        "error": "login_required"
+      }
+    ],
+    [
+      "등록",
+      "첫 번째 보안 키",
+      "MkQVnZ0XB9…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "A",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 2cb2b2의 가상 관측소 연결도를 그린다.",
+        "구름 공방 ce0e11의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 a42102에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "등록",
+      "예비 보안 키",
+      "KRQPX8IQH5…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "등록",
+      "B 보안 키",
+      "BE6sC8_vbL…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "B",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 53e0f8의 가상 관측소 연결도를 그린다.",
+        "구름 공방 4ead64의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 b25516에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "B 정상",
+      "Xu4avMZuhh…",
+      200,
+      true
+    ],
+    [
+      "B→A",
+      "GET /api/private/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "B→A 삭제",
+      "DELETE /api/keys/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "B 주소 바꿈",
+      "GET /api/private?owner=[id]",
+      200,
+      [
+        "별빛 연구실 53e0f8의 가상 관측소 연결도를 그린다.",
+        "구름 공방 4ead64의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 b25516에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "A 정상",
+      "6vMenEJ_7h…",
+      200,
+      true
+    ],
+    [
+      "A→B",
+      "GET /api/private/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "A 주소 바꿈",
+      "GET /api/private?owner=[id]",
+      200,
+      [
+        "별빛 연구실 2cb2b2의 가상 관측소 연결도를 그린다.",
+        "구름 공방 ce0e11의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 a42102에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "A 첫 키 삭제",
+      "DELETE /api/keys/[id]",
+      200,
+      {
+        "deleted": true,
+        "loginRequired": true
+      }
+    ],
+    [
+      "삭제된 키",
+      "1tgZQM5wnY…",
+      401,
+      "unknown_key"
+    ],
+    [
+      "남은 키",
+      "P5x1yZHEbK…",
+      200,
+      true
+    ],
+    [
+      "마지막 키 보호",
+      "DELETE /api/keys/[id]",
+      409,
+      {
+        "error": "last_key"
+      }
+    ],
+    [
+      "남은 키로 자료 요청",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 2cb2b2의 가상 관측소 연결도를 그린다.",
+        "구름 공방 ce0e11의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 a42102에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ]
+  ]
+}

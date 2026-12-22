@@ -1,0 +1,9 @@
+<section id="vault" aria-labelledby="vaultTitle">
+<div class="vtop"><svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="13" width="20" height="15" rx="4"/><path d="M10 13V9a6 6 0 0112 0v4M16 19v4"/></svg><div><small>PRIVATE &nbsp; / &nbsp; PASSKEY</small><h2 id="vaultTitle">비공개 노트</h2></div></div>
+<div id="locked"><p>등록한 패스키로 내 노트를 열 수 있습니다. 처음이라면 새 보관함을 만드세요.</p>
+<button id="login">패스키로 로그인</button><button class="line" id="new">새 보관함 만들기</button></div>
+<div id="private" hidden><div id="notes"></div><h3>내 패스키</h3><ul id="keys"></ul><button id="add">패스키 추가</button><button id="phone" type="button">스마트폰 패스키 추가</button><button class="line" id="logout">로그아웃</button></div>
+<form id="enroll" hidden><label for="label">패스키 이름</label><input id="label" required maxlength="30" placeholder="예: 노트북, 예비 보안 키" autocomplete="off"><p>개인정보는 쓰지 마세요. 새 보관함은 기존 계정과 분리됩니다.</p><button id="register">패스키 등록</button><button class="line" type="button" id="cancel">취소</button></form>
+<div id="message" role="status" aria-live="polite"></div>
+<details><summary>패스키를 잃어버렸다면?</summary>다른 기기나 보안 키에 미리 등록한 패스키로 로그인하세요. 마지막 키는 삭제할 수 없습니다. 사용할 키가 하나도 없으면 기존 노트를 복구할 수 없습니다.</details>
+</section>

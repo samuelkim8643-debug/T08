@@ -1,0 +1,25 @@
+.publiclabel{font-size:14px;font-weight:700;color:#1858af;margin-bottom:10px}
+nav .gate{color:#144f9c;font-weight:700;background:#e5efff;padding:7px 12px;border-radius:20px;display:inline-block}
+.waves{background:linear-gradient(130deg,#123264,#176cb5);color:#a3f1ee;font-size:42px;text-align:center;padding:18px}
+#vault{scroll-margin-top:80px;background:linear-gradient(115deg,#102748,#143e6d);color:#eff7ff;border-radius:20px;padding:clamp(20px,4vw,40px);font-size:16px;overflow-wrap:anywhere}
+#vault [hidden]{display:none!important}
+#vault .vtop,#keys li{display:flex;align-items:center;gap:18px}
+#vault h2,#vault h3,#vault p,#vault summary{color:inherit;background:none;padding:0;border:0}
+#vault h2{margin:0;font-size:27px;line-height:1.35}
+#vault small,#message,#vault svg{color:#87ece1}
+#vault small{letter-spacing:2px;font-weight:bold}
+#vault button,#vault input{font:inherit;font-weight:650;border:1px solid transparent;border-radius:10px;padding:9px 16px;margin:5px 10px 5px 0;background:#95f0e0;color:#0a3044;cursor:pointer}
+#vault button:hover{background:#fff;color:#143253}
+#vault .line{color:#fff;background:transparent;border-color:#95b3d2}
+#vault input{display:block;width:min(100%,360px);background:white;cursor:text}
+#vault button:disabled{opacity:.6;cursor:default}
+#vault details{border:0;border-top:1px solid #537090;margin:18px 0 0;padding:14px 0 0;font-size:14px;color:#d6e4f7;background:transparent}
+#vault summary{cursor:pointer}
+#notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:22px}
+#notes div{background:#f3f9ff;border-radius:12px;padding:18px;color:#183758}
+#notes strong{display:block;color:#19529c;margin-bottom:6px}
+#keys{list-style:none;padding:0}
+#keys li{justify-content:space-between;border-top:1px solid #52708d;padding:6px 0}
+#keys button{font-size:14px;flex-shrink:0}
+#message:not(:empty),#enroll{margin-top:14px}
+@media(max-width:650px){nav{gap:6px;padding:10px 14px}nav a{margin-right:9px}nav div{display:flex;align-items:center;flex-wrap:wrap}#vault{scroll-margin-top:105px}main{padding:18px 14px}}

@@ -1,0 +1,224 @@
+{
+  "time": "2026-12-21T07:15:24.851Z",
+  "publicKey": "pQECAyYgASFYIMWlgybOgtz00QyBe68LAaWyxlRDO3m5bexz4WyuD6tcIlggNcomWHLHwaBthp0Ni-j81FqIlsWPvWOmteQXWZeHSEU",
+  "challengeCount": 8,
+  "log": [
+    [
+      "미인증",
+      "GET /api/private",
+      401,
+      {
+        "error": "login_required"
+      }
+    ],
+    [
+      "등록",
+      "첫 번째 보안 키",
+      "g8KDNF-7sz…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "A",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 54a39a의 가상 관측소 연결도를 그린다.",
+        "구름 공방 91698c의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 e9d9ab에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "등록",
+      "예비 보안 키",
+      "W1V1h8j2JH…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "로그아웃 후 동일 세션",
+      401,
+      {
+        "error": "login_required"
+      }
+    ],
+    [
+      "등록",
+      "B 보안 키",
+      "-6ibKYnOwA…",
+      [
+        "id",
+        "rawId",
+        "response",
+        "type",
+        "clientExtensionResults",
+        "authenticatorAttachment"
+      ],
+      [
+        "attestationObject",
+        "clientDataJSON",
+        "transports",
+        "publicKeyAlgorithm",
+        "publicKey",
+        "authenticatorData"
+      ],
+      200
+    ],
+    [
+      "B",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 71c316의 가상 관측소 연결도를 그린다.",
+        "구름 공방 8b848b의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 72215e에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "B 정상",
+      "uQ1Dy4RHey…",
+      200,
+      true
+    ],
+    [
+      "B→A",
+      "GET /api/private/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "B→A 삭제",
+      "DELETE /api/keys/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "B 주소 바꿈",
+      "GET /api/private?owner=[id]",
+      200,
+      [
+        "별빛 연구실 71c316의 가상 관측소 연결도를 그린다.",
+        "구름 공방 8b848b의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 72215e에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "잘못된 서명",
+      "HSfBohW9G6…",
+      401,
+      "invalid_signature"
+    ],
+    [
+      "A 정상",
+      "l0PdJ9p7IA…",
+      200,
+      true
+    ],
+    [
+      "같은 로그인 본문 및 flow 쿠키 재전송",
+      401,
+      {
+        "error": "challenge_used_or_expired"
+      }
+    ],
+    [
+      "A→B",
+      "GET /api/private/[id]",
+      403,
+      {
+        "error": "forbidden"
+      }
+    ],
+    [
+      "A 주소 바꿈",
+      "GET /api/private?owner=[id]",
+      200,
+      [
+        "별빛 연구실 54a39a의 가상 관측소 연결도를 그린다.",
+        "구름 공방 91698c의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 e9d9ab에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "A 첫 키 삭제",
+      "DELETE /api/keys/[id]",
+      200,
+      {
+        "deleted": true,
+        "loginRequired": true
+      }
+    ],
+    [
+      "삭제된 키",
+      "TEvhsVZ0zK…",
+      401,
+      "unknown_key"
+    ],
+    [
+      "남은 키",
+      "ks4Wo8cVku…",
+      200,
+      true
+    ],
+    [
+      "마지막 키 보호",
+      "DELETE /api/keys/[id]",
+      409,
+      {
+        "error": "last_key"
+      }
+    ],
+    [
+      "남은 키로 자료 요청",
+      "GET /api/private",
+      200,
+      [
+        "별빛 연구실 54a39a의 가상 관측소 연결도를 그린다.",
+        "구름 공방 91698c의 인프라 실습에 지원할 계획이다.",
+        "해무 실험 e9d9ab에서 관찰과 추측을 나눠 적는 습관을 배웠다."
+      ]
+    ],
+    [
+      "만료된 챌린지",
+      "POST /api/login/verify",
+      401,
+      {
+        "error": "challenge_used_or_expired"
+      }
+    ]
+  ]
+}

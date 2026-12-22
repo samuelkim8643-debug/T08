@@ -1,0 +1,1 @@
+function revealHash(){const el=document.getElementById(location.hash.slice(1));if(!el)return;for(let p=el.parentElement;p;p=p.parentElement){if(p.tagName==='DETAILS')p.open=true;} }window.addEventListener('hashchange',revealHash);revealHash();

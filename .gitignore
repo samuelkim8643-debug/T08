@@ -1,0 +1,9 @@
+node_modules/
+*.sqlite*
+.env*
+artifacts/
+*.log
+prepare.mjs
+
+dist/
+.openai/

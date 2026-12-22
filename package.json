@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@simplewebauthn/browser": "^13.3.0",
+    "@simplewebauthn/server": "^13.3.3",
+    "esbuild-wasm": "^0.25.12"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node local.mjs",
+    "test": "node test.mjs"
+  }
+}
